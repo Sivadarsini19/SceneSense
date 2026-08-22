@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SceneSense.API/SceneSense.API.csproj" />
+  <Project Path="SceneSense.Application/SceneSense.Application.csproj" />
+  <Project Path="SceneSense.Domain/SceneSense.Domain.csproj" />
+  <Project Path="SceneSense.Infrastructure/SceneSense.Infrastructure.csproj" />
+</Solution>

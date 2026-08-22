@@ -1,0 +1,6 @@
+@SceneSense.API_HostAddress = http://localhost:5131
+
+GET {{SceneSense.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
